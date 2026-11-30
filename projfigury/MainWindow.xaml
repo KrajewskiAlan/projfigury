@@ -1,0 +1,121 @@
+﻿<Window x:Class="projfigury.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:projfigury"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <Label Content="Kwadrat" Grid.Row="0" Grid.Column="0"
+           Grid.ColumnSpan="5" Background="Gray"
+           HorizontalContentAlignment="Center"
+           VerticalContentAlignment="Center"
+           FontSize="20" FontWeight="Bold"/>
+
+        <Rectangle Grid.Row="1" Grid.Column="0"
+               Grid.RowSpan="3"
+               Fill="DarkOrange"
+               Width="100" Height="100"/>
+
+        <Label Content="Bok kwadratu:" Grid.Row="1" Grid.Column="1"/>
+        <TextBox x:Name="txtBokKwadratu"
+             Grid.Row="1" Grid.Column="2" Margin="5"/>
+
+        <Label Content="Pole kwadratu:" Grid.Row="2" Grid.Column="1"/>
+        <TextBox x:Name="txtPoleKwadratu"
+             Grid.Row="2" Grid.Column="2" Margin="5"
+             IsReadOnly="True"/>
+
+        <Label Content="Obwód kwadratu:" Grid.Row="3" Grid.Column="1"/>
+        <TextBox x:Name="txtObwodKwadratu"
+             Grid.Row="3" Grid.Column="2" Margin="5"
+             IsReadOnly="True"/>
+
+        <Button Content="Oblicz pole"
+            Grid.Row="1" Grid.Column="3"
+            Grid.RowSpan="3" Margin="5"
+            Click="PoleKwadratu_Click" FontWeight="Bold"/>
+
+        <Button Content="Oblicz obwód"
+            Grid.Row="1" Grid.Column="4"
+            Grid.RowSpan="3" Margin="5"
+            Click="ObwodKwadratu_Click" FontWeight="Bold"/>
+
+        <Label Content="Prostokąt" Grid.Row="4" Grid.Column="0"
+           Grid.ColumnSpan="5" Background="Gray"
+           HorizontalContentAlignment="Center"
+           VerticalContentAlignment="Center"
+           FontSize="20" FontWeight="Bold"/>
+
+        <Rectangle Grid.Row="5" Grid.Column="0"
+               Grid.RowSpan="4"
+               Fill="DarkCyan"
+               Width="160" Height="80"/>
+
+        <Label Content="Długość prostokąta:"
+           Grid.Row="5" Grid.Column="1"/>
+        <TextBox x:Name="txtDlugosc"
+             Grid.Row="5" Grid.Column="2" Margin="5"/>
+
+        <Label Content="Szerokość prostokąta:"
+           Grid.Row="6" Grid.Column="1"/>
+        <TextBox x:Name="txtSzerokosc"
+             Grid.Row="6" Grid.Column="2" Margin="5"/>
+
+        <Label Content="Pole prostokąta:"
+           Grid.Row="7" Grid.Column="1"/>
+        <TextBox x:Name="txtPoleProstokata"
+             Grid.Row="7" Grid.Column="2" Margin="5"
+             IsReadOnly="True"/>
+
+        <Label Content="Obwód prostokąta:"
+           Grid.Row="8" Grid.Column="1"/>
+        <TextBox x:Name="txtObwodProstokata"
+             Grid.Row="8" Grid.Column="2" Margin="5"
+             IsReadOnly="True"/>
+
+        <Button Content="Oblicz pole"
+            Grid.Row="5" Grid.Column="3"
+            Grid.RowSpan="4" Margin="5"
+            Click="PoleProstokata_Click"
+            FontWeight="Bold"
+            />
+
+        <Button Content="Oblicz obwód"
+            Grid.Row="5" Grid.Column="4"
+            Grid.RowSpan="4" Margin="5"
+            Click="ObwodProstokata_Click"
+            FontWeight="Bold"/>
+
+    </Grid>
+</Window>
